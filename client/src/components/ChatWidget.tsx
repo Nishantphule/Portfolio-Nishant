@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { AnimatePresence, motion } from 'framer-motion';
 import { Mail, ExternalLink } from 'lucide-react';
-import { suggestedQuestions, whatsappHref } from '../data/profile';
+import { profile, suggestedQuestions, whatsappHref } from '../data/profile';
 import { useChatOpen } from '../hooks/useChatOpen';
 import { usePrefersReducedMotion } from '../hooks/usePrefersReducedMotion';
 
@@ -255,7 +255,7 @@ export default function ChatWidget() {
                   <i />
                 </div>
                 <h2>ask@nishant:~$</h2>
-                <p>Answers from resume facts only. Notice period is not on file yet.</p>
+                <p>Answers from resume facts only. Notice period is {profile.noticePeriod}.</p>
               </div>
               <button type="button" className="chat-close" onClick={() => setOpen(false)} aria-label="Close chat">
                 Close

@@ -2,6 +2,7 @@ export const profile = {
   name: 'Nishant Phule',
   role: 'Backend Engineer | AI-focused',
   location: 'Nashik, India',
+  noticePeriod: '1 month',
   email: 'nishantphule12@gmail.com',
   phone: '9960435035',
   linkedin: 'https://linkedin.com/in/nishant-phule-b274ba1b7',

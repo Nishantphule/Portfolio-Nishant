@@ -91,7 +91,7 @@ npm run print
 
 This writes PDFs next to the HTML and copies the two resume PDFs into `client/public/` for the Download buttons. Expected page counts: 1 / 2 / 1.
 
-Cover letter placeholders (find-replace per application): `{{DATE}}`, `{{HIRING_MANAGER}}`, `{{COMPANY_NAME}}`, `{{ROLE_TITLE}}`, `{{WHY_THIS_COMPANY}}`, `{{TODO}}` (notice period).
+Cover letter placeholders (find-replace per application): `{{DATE}}`, `{{HIRING_MANAGER}}`, `{{COMPANY_NAME}}`, `{{ROLE_TITLE}}`, `{{WHY_THIS_COMPANY}}`. Notice period is 1 month.
 
 ## Deploy (Vercel — site + API, same origin)
 
@@ -122,4 +122,4 @@ Local dev is unchanged: `server` on :5000, `client` on :5173 with the Vite `/api
 
 ## Notice period
 
-Still `{{TODO}}` on the cover letter and in the chat prompt. Fill it when you know it; the widget will keep saying it is unknown until the server prompt is updated.
+1 month. Used on the cover letter, resumes, site chat, and the server prompt.
