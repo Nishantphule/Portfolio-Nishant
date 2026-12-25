@@ -9,7 +9,7 @@ export const profile = {
   oneLiner:
     'I ship production APIs, secure auth, and applied LLM features — not chatbot demos.',
   about: [
-    'Backend engineer with 2+ years shipping production APIs, secure auth, and applied LLM features. Promoted to Software Engineer in Dec 2025; currently converting legacy systems to React/Node while building an LLM-powered project-management product. Upskilling in AI engineering with Airtribe since Nov 2025.',
+    'Backend engineer with 3+ years shipping production APIs, secure auth, and applied LLM features. Promoted to Software Engineer in Dec 2025; currently converting legacy systems to React/Node while building an LLM-powered project-management product. Upskilling in AI engineering with Airtribe since Nov 2025.',
     'I lean backend and AI: multi-tenant APIs, Razorpay webhooks, JWT/httpOnly-cookie auth, OpenRouter workflows with deterministic fallbacks, and n8n backup-management flows. Frontend and mobile are supporting skills, not the pitch.',
   ],
   resumes: [

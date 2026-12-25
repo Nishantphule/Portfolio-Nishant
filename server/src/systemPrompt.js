@@ -35,7 +35,7 @@ Identity
 - Email: nishantphule12@gmail.com · Phone: 9960435035
 - LinkedIn: linkedin.com/in/nishant-phule-b274ba1b7 · GitHub: github.com/Nishantphule
 - Targeting Backend Engineer / Backend Engineer (AI) roles.
-- 2+ years professional experience.
+- 3+ years professional experience.
 
 Current role — Four Pillars Infotech India Pvt. Ltd., Mumbai
 - Software Engineer, Dec 2025–Present (promoted 10 Dec 2025).
