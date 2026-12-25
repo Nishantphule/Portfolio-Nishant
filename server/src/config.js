@@ -5,7 +5,7 @@ export const config = {
   openRouterApiKey: process.env.OPENROUTER_API_KEY?.trim() || '',
   clientOrigin: process.env.CLIENT_ORIGIN?.trim() || 'http://localhost:5173',
   /** Cheap/fast OpenRouter model — swap here without touching the route. */
-  openRouterModel: 'dots-studio/dots-3-note-preview:free',
+  openRouterModel: 'nvidia/nemotron-3.5-super-vl:free',
   openRouterUrl: 'https://openrouter.ai/api/v1/chat/completions',
   google: {
     clientId: process.env.GOOGLE_CLIENT_ID?.trim() || '',
